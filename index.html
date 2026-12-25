@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-GB" class="motion-safe:scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bean &amp; Leaf | Coffee shop in Cambridge</title>
+  <meta name="description" content="Bean &amp; Leaf is a coffee shop in Cambridge. See our menu, find out where we are, when we're open and how to get in touch.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232f5d3a'/%3E%3Cpath d='M9 23C9 13 15 9 24 8c0 10-6 15-15 15Z' fill='%23f8f2e7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    /* Brand colours and fonts: change them here */
+    @theme {
+      --color-cream: #f8f2e7;
+      --color-oat: #efe4d0;
+      --color-espresso: #2e1f16;
+      --color-leaf: #2f5d3a;
+      --color-caramel: #e6b47a;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-sans: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-cream font-sans text-lg leading-relaxed text-espresso antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-10 focus:rounded focus:bg-espresso focus:px-4 focus:py-3 focus:text-cream">Skip to content</a>
+
+  <header class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5 py-4">
+    <a href="#main" class="inline-flex min-h-11 items-center gap-2 font-display text-2xl font-bold focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-leaf">
+      <svg aria-hidden="true" viewBox="0 0 32 32" class="size-8"><circle cx="16" cy="16" r="16" class="fill-leaf"/><path d="M9 23C9 13 15 9 24 8c0 10-6 15-15 15Z" class="fill-cream"/><path d="M9 23 19 13" class="stroke-leaf" stroke-width="1.5" stroke-linecap="round"/></svg>
+      Bean &amp; Leaf
+    </a>
+    <nav aria-label="Main">
+      <ul class="flex gap-1 text-base font-semibold">
+        <li><a href="#drinks" class="inline-flex min-h-11 items-center px-3 underline-offset-4 hover:underline focus-visible:outline-3 focus-visible:outline-leaf">Drinks</a></li>
+        <li><a href="#visit" class="inline-flex min-h-11 items-center px-3 underline-offset-4 hover:underline focus-visible:outline-3 focus-visible:outline-leaf">Visit us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section aria-labelledby="hero-title" class="mx-auto grid max-w-5xl items-center gap-10 px-5 pb-16 pt-8 md:grid-cols-2 md:py-20">
+      <div>
+        <p class="text-base font-semibold text-leaf">Your local coffee shop</p>
+        <h1 id="hero-title" class="mt-3 font-display text-5xl font-bold leading-[1.05] sm:text-6xl">Coffee, tea and a good break.</h1>
+        <p class="mt-5 max-w-md">Bean &amp; Leaf is a place to pick up a cup, sit for a while or catch up with someone. Come and see us.</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="#visit" class="inline-flex min-h-12 items-center justify-center rounded-full bg-leaf px-8 font-semibold text-cream hover:bg-espresso focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-leaf">Find us</a>
+          <a href="#hours" class="inline-flex min-h-12 items-center justify-center rounded-full border-2 border-espresso px-8 font-semibold hover:bg-oat focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-leaf">Opening hours</a>
+        </div>
+      </div>
+
+      <!-- Illustration drawn for this site -->
+      <svg role="img" aria-label="Illustration of a cup of coffee with leaves around it" viewBox="0 0 400 400" class="mx-auto h-auto w-full max-w-sm">
+        <circle cx="200" cy="200" r="190" class="fill-oat"/>
+        <path d="M70 190C40 130 62 92 122 80c18 58-2 96-52 110Z" class="fill-leaf"/>
+        <path d="M318 150c-6-52 18-78 62-76 2 46-18 72-62 76Z" class="fill-leaf"/>
+        <g fill="none" stroke-width="8" stroke-linecap="round" class="stroke-espresso">
+          <path d="M165 150c-18-22 18-34 0-60"/>
+          <path d="M205 150c-18-22 18-34 0-60"/>
+          <path d="M245 150c-18-22 18-34 0-60"/>
+        </g>
+        <ellipse cx="200" cy="318" rx="140" ry="20" class="fill-caramel"/>
+        <path d="M275 205h15a38 38 0 0 1 0 76h-25" fill="none" stroke-width="18" class="stroke-espresso"/>
+        <path d="M110 180h180v55a90 80 0 0 1-180 0Z" class="fill-espresso"/>
+        <path d="M172 262c0-32 22-46 58-48 0 34-22 50-58 48Z" class="fill-cream"/>
+      </svg>
+    </section>
+
+    <!-- Drinks -->
+    <section id="drinks" aria-labelledby="drinks-title" class="bg-espresso text-cream">
+      <div class="mx-auto max-w-5xl px-5 py-16 md:py-20">
+        <h2 id="drinks-title" class="font-display text-4xl font-bold">Bean, or leaf?</h2>
+        <p class="mt-3 max-w-xl">Whichever side you're on, take your pick below.</p>
+        <div class="mt-10 grid gap-10 md:grid-cols-2">
+          <div>
+            <h3 class="border-b border-caramel pb-3 font-display text-2xl text-caramel">Coffee</h3>
+            <ul class="mt-4 space-y-3">
+              <li class="flex flex-wrap justify-between gap-2"><span>Americano</span><span>£3.00</span></li>
+              <li class="flex flex-wrap justify-between gap-2"><span>Latte</span><span>£3.20</span></li>
+              <li class="flex flex-wrap justify-between gap-2"><span>Espresso</span><span>£2.80</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="border-b border-caramel pb-3 font-display text-2xl text-caramel">Tea</h3>
+            <ul class="mt-4 space-y-3">
+              <li class="flex flex-wrap justify-between gap-2"><span>English Breakfast Tea</span><span>£3.00</span></li>
+              <li class="flex flex-wrap justify-between gap-2"><span>Earl Grey</span><span>£3.00</span></li>
+              <li class="flex flex-wrap justify-between gap-2"><span>Berry Blast</span><span>£3.00</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit -->
+    <section id="visit" aria-labelledby="visit-title" class="mx-auto max-w-5xl px-5 py-16 md:py-20">
+      <h2 id="visit-title" class="font-display text-4xl font-bold">Visit us</h2>
+      <p class="mt-3 max-w-xl">Here's where to find us, when to come and how to get in touch.</p>
+      <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-2xl bg-oat p-6">
+          <h3 class="font-display text-2xl font-bold">Where</h3>
+          <address class="mt-3 not-italic">Cambridge, UK</address>
+        </div>
+        <div id="hours" class="rounded-2xl bg-oat p-6">
+          <h3 class="font-display text-2xl font-bold">Opening hours</h3>
+          <dl class="mt-3 space-y-2">
+            <div class="flex flex-wrap justify-between gap-x-3"><dt>Monday to Friday</dt><dd>9am – 5pm</dd></div>
+            <div class="flex flex-wrap justify-between gap-x-3"><dt>Saturday</dt><dd>10am – 4pm</dd></div>
+            <div class="flex flex-wrap justify-between gap-x-3"><dt>Sunday</dt><dd>Closed</dd></div>
+          </dl>
+        </div>
+        <div class="rounded-2xl bg-oat p-6 md:col-span-2 lg:col-span-1">
+          <h3 class="font-display text-2xl font-bold">Contact</h3>
+          <p class="mt-3">Phone: 01223 xxxxxx</p>
+          <p class="mt-2">Email<br><a class="inline-flex min-h-11 items-center break-all underline underline-offset-4 focus-visible:outline-3 focus-visible:outline-leaf" href="mailto:chitchat@beanandleaf.com">chitchat@beanandleaf.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-leaf text-cream">
+    <div class="mx-auto flex max-w-5xl flex-col gap-2 px-5 py-8 text-base sm:flex-row sm:items-center sm:justify-between">
+      <p><span class="font-display text-xl font-bold">Bean &amp; Leaf</span> &middot; Cambridge</p>
+      <p>Demo site – not a real business</p>
+      <a href="#main" class="inline-flex min-h-11 items-center underline underline-offset-4 focus-visible:outline-3 focus-visible:outline-cream">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
