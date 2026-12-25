@@ -2,7 +2,7 @@
 
 A one-page demo website for the Bean & Leaf coffee shop. It has an introduction, a drinks menu and a "Visit us" section (address, opening hours and contact details). The main aim is to help people find and visit the shop.
 
-The menu, opening hours and email address are filled in. The full address and complete phone number are still needed (see "Before launch").
+The menu and opening hours are filled in. A real email address, the full address and the complete phone number are still needed (see "Before launch").
 
 ## Files
 
@@ -45,7 +45,7 @@ Open `index.html` in a text editor such as Notepad, make the change, save, then 
 
        <p class="mt-3">Phone: <a class="inline-flex min-h-11 items-center underline" href="tel:+441223XXXXXX">01223 XXXXXX</a></p>
 
-3. Confirm that the shop owns the `beanandleaf.com` domain and that `chitchat@beanandleaf.com` receives email.
+3. Replace `beanandleaf@example.com` with the shop's real email address. It is a demo address that cannot receive mail. In `index.html`, change it in both places on the "Email" line (the `mailto:` link and the visible text).
 4. Check the wording with the shop. It assumes they serve both coffee and tea and have somewhere to sit.
 5. Consider adding directions, parking details and a map link once the address is known, and real photos or a logo if the shop has them.
 6. Compile the CSS with the Tailwind CLI. The Tailwind script used here is meant for development, not live sites. A web developer can do this step.
